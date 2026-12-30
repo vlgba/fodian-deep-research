@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>《大藏經索引》五十類表 · 整理版</title>
+<meta name="description" content="《大藏經索引》五十類表整理版：五十類目、細目、星號補訂標記，附五疑難詞（《大正藏》全文檢索佐證）校勘備註與本系列報告對讀。">
+<style>
+:root{--ink:#1e1b16;--ink-soft:#4a443a;--ink-mute:#7a7264;--paper:#faf7f1;--paper-2:#f3eee4;--line:#e0d8c8;--accent:#7b2d26;--accent-2:#1f4e5a;--gold:#a8823c;--card:#fffdf8;}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Songti TC","Noto Serif TC","Source Han Serif TC","PMingLiU","MingLiU","PingFang TC",serif;font-size:17px;line-height:1.9;-webkit-font-smoothing:antialiased;}
+header.cover{background:linear-gradient(150deg,#f9f3e7 0%,#f3e7d2 55%,#ebd9bd 100%);color:#3a2c22;padding:58px 28px 50px;position:relative;overflow:hidden;border-bottom:1px solid #ddc9a8;}
+header.cover::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.55),transparent 65%);}
+.cover-inner{max-width:980px;margin:0 auto;position:relative;z-index:1;}
+.back{display:inline-block;margin-bottom:20px;padding:5px 12px;font-family:"PingFang TC","Noto Sans TC",sans-serif;font-size:13px;color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:4px;background:rgba(255,255,255,.35);transition:background .18s,color .18s;}
+.back:hover{background:var(--accent);color:#fff;}
+.cover .kicker{letter-spacing:.32em;font-size:13px;color:#8a6a35;font-family:"PingFang TC","Noto Sans TC",sans-serif;margin-bottom:16px;}
+.cover h1{font-size:clamp(28px,4.6vw,44px);font-weight:600;letter-spacing:.08em;margin:0 0 14px;line-height:1.35;}
+.cover .sub{color:#6b5944;font-size:16px;max-width:790px;margin:0 0 24px;line-height:1.85;}
+.cover .meta{display:flex;flex-wrap:wrap;gap:10px 26px;font-size:14px;color:#7a6851;font-family:"PingFang TC","Noto Sans TC",sans-serif;}
+.cover .meta b{color:#7b2d26;font-weight:600;}
+.stats{max-width:980px;margin:0 auto;padding:24px 28px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:15px 18px;text-align:center;}
+.stat .n{display:block;font-size:25px;color:var(--accent);line-height:1.3;font-family:"PingFang TC","Noto Sans TC",sans-serif;font-weight:700;}
+.stat .l{display:block;font-size:13px;color:var(--ink-mute);margin-top:4px;letter-spacing:.06em;}
+.wrap{max-width:980px;margin:0 auto;padding:30px 28px 90px;}
+.toc-nav{background:var(--paper-2);border:1px solid var(--line);border-radius:8px;padding:18px 22px;margin-bottom:32px;}
+.toc-nav .t{font-size:14px;letter-spacing:.2em;color:var(--ink-soft);margin-bottom:10px;}
+.toc-nav a{display:inline-block;margin:4px 18px 4px 0;color:var(--accent-2);text-decoration:none;font-size:15px;border-bottom:1px dotted var(--accent-2);}
+.toc-nav a:hover{color:var(--accent);border-color:var(--accent);}
+.sec{font-size:24px;font-weight:600;letter-spacing:.06em;color:var(--ink);border-bottom:2px solid var(--accent);padding-bottom:9px;margin:46px 0 20px;}
+.sec:first-child{margin-top:0;}
+.intro{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px 24px;}
+.intro p{margin:0 0 12px;}
+.intro p:last-child{margin-bottom:0;}
+.legend{background:#f6efe2;border:1px dashed var(--gold);border-radius:8px;padding:12px 20px;margin-top:16px;font-size:14px;color:var(--ink-soft);}
+.legend b{color:var(--accent);}
+.tools{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px 20px;margin:20px 0 26px;font-family:"PingFang TC","Noto Sans TC",sans-serif;}
+.searchrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;}
+#q{flex:1;min-width:220px;padding:9px 13px;font-size:15px;border:1px solid var(--line);border-radius:5px;background:#fffdf9;color:var(--ink);font-family:inherit;}
+#q:focus{outline:none;border-color:var(--accent);}
+.fbtn{padding:7px 13px;font-size:13px;border:1px solid var(--line);border-radius:5px;background:var(--paper-2);color:var(--ink-soft);cursor:pointer;font-family:inherit;}
+.fbtn.on{background:var(--accent);color:#fff;border-color:var(--accent);}
+.qnav{margin-top:14px;padding-top:12px;border-top:1px dotted var(--line);display:flex;flex-wrap:wrap;gap:5px;align-items:center;}
+.qnav .ql{font-size:12px;color:var(--ink-mute);margin-right:8px;letter-spacing:.1em;}
+.qnum{display:inline-block;min-width:27px;text-align:center;padding:2px 5px;font-size:12px;color:var(--accent-2);text-decoration:none;border:1px solid var(--line);border-radius:4px;background:#fff;}
+.qnum:hover{background:var(--accent);color:#fff;border-color:var(--accent);}
+.gtitle{font-size:19px;font-weight:600;color:var(--accent);letter-spacing:.08em;margin:34px 0 14px;padding-left:10px;border-left:4px solid var(--gold);font-family:"PingFang TC","Noto Sans TC",sans-serif;}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px;}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px 18px;scroll-margin-top:18px;}
+.card:hover{border-color:var(--gold);}
+.chead{display:flex;align-items:baseline;gap:11px;margin-bottom:8px;}
+.cnum{font-family:"PingFang TC","Noto Sans TC",sans-serif;font-size:14px;font-weight:700;color:var(--gold);}
+.chead h3{font-size:19px;margin:0;font-weight:600;letter-spacing:.05em;color:var(--ink);}
+.cdesc{font-size:14px;color:var(--ink-soft);line-height:1.78;margin:0 0 10px;}
+.subs{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px;}
+.subs li{font-family:"PingFang TC","Noto Sans TC",sans-serif;font-size:12.5px;line-height:1.5;color:var(--accent-2);background:var(--paper-2);border:1px solid var(--line);border-radius:4px;padding:2px 8px;}
+.subs li.star{border-color:var(--gold);color:var(--accent);background:#fbf3e2;font-weight:600;}
+.nosub{font-size:13px;color:var(--ink-mute);margin:0;font-family:"PingFang TC","Noto Sans TC",sans-serif;}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14.5px;background:var(--card);}
+caption{caption-side:top;text-align:left;font-size:14px;color:var(--ink-soft);font-family:"PingFang TC","Noto Sans TC",sans-serif;padding:0 0 8px;letter-spacing:.04em;}
+th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top;line-height:1.75;}
+th{background:var(--paper-2);color:var(--ink);font-weight:600;font-family:"PingFang TC","Noto Sans TC",sans-serif;font-size:13.5px;}
+td.nw{white-space:nowrap;font-weight:700;color:var(--accent);font-size:16px;}
+td.nl{white-space:nowrap;color:var(--accent-2);font-family:"PingFang TC","Noto Sans TC",sans-serif;font-size:13px;}
+.xref{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;}
+.xitem{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px 18px;}
+.xitem h3{font-size:16px;margin:0 0 8px;color:var(--accent);font-weight:600;}
+.xitem p{font-size:14px;color:var(--ink-soft);margin:0;line-height:1.8;}
+.xitem a{color:var(--accent-2);text-decoration:none;border-bottom:1px dotted var(--accent-2);}
+.note-box{background:var(--paper-2);border:1px solid var(--line);border-radius:8px;padding:18px 22px;margin-top:36px;font-size:14px;color:var(--ink-soft);line-height:1.85;}
+.note-box b{color:var(--accent);}
+.footer{max-width:980px;margin:0 auto;padding:0 28px 60px;font-size:13px;color:var(--ink-mute);line-height:1.85;border-top:1px solid var(--line);padding-top:20px;}
+.empty{display:none;background:var(--card);border:1px dashed var(--gold);border-radius:8px;padding:20px;text-align:center;color:var(--ink-mute);font-size:15px;}
+@media(max-width:640px){table{display:block;overflow-x:auto;} .chead h3{font-size:17px;}}
+@media print{header.cover{background:#f3e7d2 !important;-webkit-print-color-adjust:exact;print-color-adjust:exact;} body{background:#fff;} .tools,.toc-nav{display:none;} .card,.gtitle{break-inside:avoid;}}
+
+.orig{list-style:none;margin:14px 0;padding:0;font-size:14.5px;line-height:1.85;}
+.orig li{padding:5px 0 5px 4px;border-bottom:1px dotted var(--line);}
+.orig li strong{color:var(--accent);}
+.author{font-family:"PingFang TC","Noto Sans TC",sans-serif;font-size:14px;color:var(--accent-2);letter-spacing:.14em;margin:0 0 14px !important;}
+.app-t{font-size:20px;color:var(--accent);border-bottom:1px solid var(--gold);padding-bottom:7px;margin:32px 0 16px;letter-spacing:.06em;}
+.sub-h{font-size:16px;color:var(--ink);margin:22px 0 8px;font-weight:600;}
+.src-note{font-size:13.5px;color:var(--ink-mute);border-left:3px solid var(--gold);padding-left:12px;margin:0 0 16px !important;}
+.difftab td{font-size:13.5px;line-height:1.7;}
+.difftab tr.major td{background:#fbf4e6;}
+.difftab td.dn{font-weight:700;color:var(--gold);text-align:center;}
+.difftab td.dname{white-space:nowrap;font-weight:600;color:var(--ink);}
+.stx{background:#fbf3e2;border:1px solid var(--gold);color:var(--accent);border-radius:3px;padding:0 4px;font-weight:600;font-size:12.5px;}
+
+</style>
+</head>
+<body>
+
+<header class="cover"><div class="cover-inner">
+<a class="back" href="index.html">← 返回總目錄</a>
+<div class="kicker">佛典檢索與文獻研究 · 索引工具增補</div>
+<h1>《大藏經索引》五十類表 · 整理版</h1>
+<p class="sub">以詞彙義理為經、以五十類目為緯，重構日本新編《大藏經索引》之分類骨架；全文轉錄王雷泉〈日本新編《大藏經索引》介紹〉及「方法論與學術史反思」，附原表與整理版五十類逐類對勘、五疑難詞校勘備註，並以《大正藏》全文文本逐字檢索為佐證，與本系列藏經報告及史料學方法對讀。</p>
+<div class="meta">
+<span><b>類目總數</b>　50 類</span>
+<span><b>細目總數</b>　196 目</span>
+<span><b>補訂標記</b>　* 8 處</span>
+<span><b>文獻依據</b>　王雷泉〈日本新編《大藏經索引》介紹〉</span>
+<span><b>整理日期</b>　2026-12-30</span>
+</div></div></header>
+
+<div class="stats">
+<div class="stat"><span class="n">50</span><span class="l">主題類別</span></div>
+<div class="stat"><span class="n">196</span><span class="l">細分條目</span></div>
+<div class="stat"><span class="n">8</span><span class="l">補立／改訂子目（*）</span></div>
+<div class="stat"><span class="n">15</span><span class="l">新舊實質改訂</span></div>
+<div class="stat"><span class="n">5</span><span class="l">疑難詞校勘</span></div>
+<div class="stat"><span class="n">1</span><span class="l">王雷泉導論全文</span></div>
+</div>
+
+<div class="wrap">
+
+<nav class="toc-nav">
+<div class="t">快速導覽</div>
+<a href="#intro">編例與說明</a>
+<a href="#table">五十類表全文</a>
+<a href="#collation">五疑難詞校勘備註</a>
+<a href="#wang">王雷泉導論全文</a>
+<a href="#diff">原表與整理版對勘</a>
+<a href="#xref">與本系列報告對讀</a>
+</nav>
+
+<h2 class="sec" id="intro">編例與說明</h2>
+<div class="intro">
+<p>《大藏經索引》為《大正新脩大藏經》別卷之詞彙索引，以「五十類」統攝大藏經中之名相、事數、人物、地理、器物與文藝語彙；有別於《大正藏》正編以經籍部類為序的典籍目錄，五十類表係以<strong>詞彙所指之義理與事相</strong>為分類標準，可視為漢文大藏經的「概念地圖」。</p>
+<p>本整理版保留五十類之原序與釋義，並就若干易混處補入界分說明：第 5 惑業收惑、業、苦之具體法相，緣起、因果之理論總說歸第 3 教理並設參見；第 20 陀羅尼與第 22 咒術、第 17 事相分判密教儀軌、判教語與民間禁咒方術；第 28 物理、第 30 心理皆置於佛典色法、心王心所之分析脈絡，不以近代學科逕格；第 41 名數改作「跨類形式標籤類」，主詞先按義入主題類，本類僅彙列詞目與主收類索引號，不另編重複釋義。</p>
+<p>第 11 類原類名「人名」，因子目多為身分類稱而缺專名格，今改名「人物」並補立「人物專名*」；類名或子目帶 <strong>*</strong> 者，為整理者新補或改訂之處，共 8 處，冀便日後與原刊逐條比勘。</p>
+<div class="legend"><b>星號體例</b>　* 表示整理者補立或改訂之子目：⑥無為法、⑥菩薩名號、⑥人物專名、①學派、部派、③禁咒與方術、②論理學與辯論法、①民族名、③王朝。原表校記仍以「存原詞、待核原書」為原則，見下方校勘表。</div>
+</div>
+
+<h2 class="sec" id="table">五十類表全文</h2>
+<div class="tools">
+<div class="searchrow">
+<input id="q" type="search" placeholder="輸入類名、釋義或細目關鍵詞（如：緣起、陀羅尼、曼陀羅、名數）">
+<button class="fbtn on" data-g="all">全部 50 類</button>
+<button class="fbtn" data-g="甲、教義與修證（1–22）">教義與修證 1–22</button>
+<button class="fbtn" data-g="乙、世間與世俗（23–40）">世間與世俗 23–40</button>
+<button class="fbtn" data-g="丙、文化、典籍與雜語（41–50）">文化與雜語 41–50</button>
+</div>
+<div class="qnav"><span class="ql">類號速查</span><a href="#c1" class="qnum">1</a><a href="#c2" class="qnum">2</a><a href="#c3" class="qnum">3</a><a href="#c4" class="qnum">4</a><a href="#c5" class="qnum">5</a><a href="#c6" class="qnum">6</a><a href="#c7" class="qnum">7</a><a href="#c8" class="qnum">8</a><a href="#c9" class="qnum">9</a><a href="#c10" class="qnum">10</a><a href="#c11" class="qnum">11</a><a href="#c12" class="qnum">12</a><a href="#c13" class="qnum">13</a><a href="#c14" class="qnum">14</a><a href="#c15" class="qnum">15</a><a href="#c16" class="qnum">16</a><a href="#c17" class="qnum">17</a><a href="#c18" class="qnum">18</a><a href="#c19" class="qnum">19</a><a href="#c20" class="qnum">20</a><a href="#c21" class="qnum">21</a><a href="#c22" class="qnum">22</a><a href="#c23" class="qnum">23</a><a href="#c24" class="qnum">24</a><a href="#c25" class="qnum">25</a><a href="#c26" class="qnum">26</a><a href="#c27" class="qnum">27</a><a href="#c28" class="qnum">28</a><a href="#c29" class="qnum">29</a><a href="#c30" class="qnum">30</a><a href="#c31" class="qnum">31</a><a href="#c32" class="qnum">32</a><a href="#c33" class="qnum">33</a><a href="#c34" class="qnum">34</a><a href="#c35" class="qnum">35</a><a href="#c36" class="qnum">36</a><a href="#c37" class="qnum">37</a><a href="#c38" class="qnum">38</a><a href="#c39" class="qnum">39</a><a href="#c40" class="qnum">40</a><a href="#c41" class="qnum">41</a><a href="#c42" class="qnum">42</a><a href="#c43" class="qnum">43</a><a href="#c44" class="qnum">44</a><a href="#c45" class="qnum">45</a><a href="#c46" class="qnum">46</a><a href="#c47" class="qnum">47</a><a href="#c48" class="qnum">48</a><a href="#c49" class="qnum">49</a><a href="#c50" class="qnum">50</a></div>
+</div>
+<div class="empty" id="empty">未找到相符類目，請更換關鍵詞。</div>
+<div class="gsec" data-g="甲、教義與修證（1–22）"><div class="gtitle">甲、教義與修證（1–22）</div><div class="grid"><article class="card" id="c1" data-g="甲、教義與修證（1–22）" data-k="1 教說 經典分類名目：①通說；②三藏；③九分教；④十二分教 ①通說 ②三藏 ③九分教 ④十二分教">
+<div class="chead"><span class="cnum">01</span><h3>教說</h3></div>
+<p class="cdesc">經典分類名目：①通說；②三藏；③九分教；④十二分教</p>
+<ul class="subs"><li class="">①通說</li><li class="">②三藏</li><li class="">③九分教</li><li class="">④十二分教</li></ul>
+</article><article class="card" id="c2" data-g="甲、教義與修證（1–22）" data-k="2 教判 大乘小乘、一乘三乘、密宗及各宗判教之用語：①通說；②大、小乘；③一、三乘；④各說 ①通說 ②大、小乘 ③一、三乘 ④各說">
+<div class="chead"><span class="cnum">02</span><h3>教判</h3></div>
+<p class="cdesc">大乘小乘、一乘三乘、密宗及各宗判教之用語：①通說；②大、小乘；③一、三乘；④各說</p>
+<ul class="subs"><li class="">①通說</li><li class="">②大、小乘</li><li class="">③一、三乘</li><li class="">④各說</li></ul>
+</article><article class="card" id="c3" data-g="甲、教義與修證（1–22）" data-k="3 教理 表顯教理之用語，如三法印、空、中、緣起、佛性、如來藏等：①通說；②各說；③緣起與因果；④空性與中道；⑤佛性與如來藏；⑥唯識與心識教理 ①通說 ②各說 ③緣起與因果 ④空性與中道 ⑤佛性與如來藏 ⑥唯識與心識教理">
+<div class="chead"><span class="cnum">03</span><h3>教理</h3></div>
+<p class="cdesc">表顯教理之用語，如三法印、空、中、緣起、佛性、如來藏等：①通說；②各說；③緣起與因果；④空性與中道；⑤佛性與如來藏；⑥唯識與心識教理</p>
+<ul class="subs"><li class="">①通說</li><li class="">②各說</li><li class="">③緣起與因果</li><li class="">④空性與中道</li><li class="">⑤佛性與如來藏</li><li class="">⑥唯識與心識教理</li></ul>
+</article><article class="card" id="c4" data-g="甲、教義與修證（1–22）" data-k="4 法相 詮解宇宙萬象與本體之用語，與五位諸法相關：①通說；②色法；③心法；④心所法；⑤心不相應行法；⑥無為法* ①通說 ②色法 ③心法 ④心所法 ⑤心不相應行法 ⑥無為法*">
+<div class="chead"><span class="cnum">04</span><h3>法相</h3></div>
+<p class="cdesc">詮解宇宙萬象與本體之用語，與五位諸法相關：①通說；②色法；③心法；④心所法；⑤心不相應行法；⑥無為法*</p>
+<ul class="subs"><li class="">①通說</li><li class="">②色法</li><li class="">③心法</li><li class="">④心所法</li><li class="">⑤心不相應行法</li><li class="star">⑥無為法*</li></ul>
+</article><article class="card" id="c5" data-g="甲、教義與修證（1–22）" data-k="5 惑業 有關輪迴惑障、業道與苦果之用語（本類收惑、業、苦之具體法相；緣起、因果之理論總說入 3 教理，本類設參見）：①通說；②惑；③業；④苦 ①通說 ②惑 ③業 ④苦">
+<div class="chead"><span class="cnum">05</span><h3>惑業</h3></div>
+<p class="cdesc">有關輪迴惑障、業道與苦果之用語（本類收惑、業、苦之具體法相；緣起、因果之理論總說入 3 教理，本類設參見）：①通說；②惑；③業；④苦</p>
+<ul class="subs"><li class="">①通說</li><li class="">②惑</li><li class="">③業</li><li class="">④苦</li></ul>
+</article><article class="card" id="c6" data-g="甲、教義與修證（1–22）" data-k="6 行位 標示修行位次、斷惑證理得果之用語：①通說；②凡夫位；③聲聞位；④緣覺位；⑤菩薩位 ①通說 ②凡夫位 ③聲聞位 ④緣覺位 ⑤菩薩位">
+<div class="chead"><span class="cnum">06</span><h3>行位</h3></div>
+<p class="cdesc">標示修行位次、斷惑證理得果之用語：①通說；②凡夫位；③聲聞位；④緣覺位；⑤菩薩位</p>
+<ul class="subs"><li class="">①通說</li><li class="">②凡夫位</li><li class="">③聲聞位</li><li class="">④緣覺位</li><li class="">⑤菩薩位</li></ul>
+</article><article class="card" id="c7" data-g="甲、教義與修證（1–22）" data-k="7 戒律 戒律種類、細目、持犯等之用語：①通說；②各說 ①通說 ②各說">
+<div class="chead"><span class="cnum">07</span><h3>戒律</h3></div>
+<p class="cdesc">戒律種類、細目、持犯等之用語：①通說；②各說</p>
+<ul class="subs"><li class="">①通說</li><li class="">②各說</li></ul>
+</article><article class="card" id="c8" data-g="甲、教義與修證（1–22）" data-k="8 禪觀 一般禪定、三昧、觀法之用語：①通說；②禪定；③觀法 ①通說 ②禪定 ③觀法">
+<div class="chead"><span class="cnum">08</span><h3>禪觀</h3></div>
+<p class="cdesc">一般禪定、三昧、觀法之用語：①通說；②禪定；③觀法</p>
+<ul class="subs"><li class="">①通說</li><li class="">②禪定</li><li class="">③觀法</li></ul>
+</article><article class="card" id="c9" data-g="甲、教義與修證（1–22）" data-k="9 世界 三界、六道等之用語：①通說（含三界六道、二十五有）；②天；③人；④地獄；⑤餓鬼；⑥畜生；⑦阿修羅；⑧其他 ①通說（含三界六道、二十五有） ②天 ③人 ④地獄 ⑤餓鬼 ⑥畜生 ⑦阿修羅 ⑧其他">
+<div class="chead"><span class="cnum">09</span><h3>世界</h3></div>
+<p class="cdesc">三界、六道等之用語：①通說（含三界六道、二十五有）；②天；③人；④地獄；⑤餓鬼；⑥畜生；⑦阿修羅；⑧其他</p>
+<ul class="subs"><li class="">①通說（含三界六道、二十五有）</li><li class="">②天</li><li class="">③人</li><li class="">④地獄</li><li class="">⑤餓鬼</li><li class="">⑥畜生</li><li class="">⑦阿修羅</li><li class="">⑧其他</li></ul>
+</article><article class="card" id="c10" data-g="甲、教義與修證（1–22）" data-k="10 佛 佛之德性、身土與佛、菩薩、諸尊名號之用語：①通說；②德性；③佛身；④佛土；⑤佛名；⑥菩薩名號*；⑦諸尊 ①通說 ②德性 ③佛身 ④佛土 ⑤佛名 ⑥菩薩名號* ⑦諸尊">
+<div class="chead"><span class="cnum">10</span><h3>佛</h3></div>
+<p class="cdesc">佛之德性、身土與佛、菩薩、諸尊名號之用語：①通說；②德性；③佛身；④佛土；⑤佛名；⑥菩薩名號*；⑦諸尊</p>
+<ul class="subs"><li class="">①通說</li><li class="">②德性</li><li class="">③佛身</li><li class="">④佛土</li><li class="">⑤佛名</li><li class="star">⑥菩薩名號*</li><li class="">⑦諸尊</li></ul>
+</article><article class="card" id="c11" data-g="甲、教義與修證（1–22）" data-k="11 人物 有關人物專名與身分類稱之詞彙（原類名「人名」，子目原多為身分類稱而缺專名格，今補立）：①比丘、比丘尼；②優婆塞、優婆夷；③仙人；④外道；⑤菩薩；⑥人物專名*；⑦其他 ①比丘、比丘尼 ②優婆塞、優婆夷 ③仙人 ④外道 ⑤菩薩 ⑥人物專名* ⑦其他">
+<div class="chead"><span class="cnum">11</span><h3>人物</h3></div>
+<p class="cdesc">有關人物專名與身分類稱之詞彙（原類名「人名」，子目原多為身分類稱而缺專名格，今補立）：①比丘、比丘尼；②優婆塞、優婆夷；③仙人；④外道；⑤菩薩；⑥人物專名*；⑦其他</p>
+<ul class="subs"><li class="">①比丘、比丘尼</li><li class="">②優婆塞、優婆夷</li><li class="">③仙人</li><li class="">④外道</li><li class="">⑤菩薩</li><li class="star">⑥人物專名*</li><li class="">⑦其他</li></ul>
+</article><article class="card" id="c12" data-g="甲、教義與修證（1–22）" data-k="12 教派 有關學派、部派與宗派之用語：①學派、部派*；②宗派 ①學派、部派* ②宗派">
+<div class="chead"><span class="cnum">12</span><h3>教派</h3></div>
+<p class="cdesc">有關學派、部派與宗派之用語：①學派、部派*；②宗派</p>
+<ul class="subs"><li class="star">①學派、部派*</li><li class="">②宗派</li></ul>
+</article><article class="card" id="c13" data-g="甲、教義與修證（1–22）" data-k="13 教團 有關僧伽、教團法規及僧階之用語：①通說；②法規；③僧階；④其他 ①通說 ②法規 ③僧階 ④其他">
+<div class="chead"><span class="cnum">13</span><h3>教團</h3></div>
+<p class="cdesc">有關僧伽、教團法規及僧階之用語：①通說；②法規；③僧階；④其他</p>
+<ul class="subs"><li class="">①通說</li><li class="">②法規</li><li class="">③僧階</li><li class="">④其他</li></ul>
+</article><article class="card" id="c14" data-g="甲、教義與修證（1–22）" data-k="14 寺院 有關寺院之用語：①通說；②各說 ①通說 ②各說">
+<div class="chead"><span class="cnum">14</span><h3>寺院</h3></div>
+<p class="cdesc">有關寺院之用語：①通說；②各說</p>
+<ul class="subs"><li class="">①通說</li><li class="">②各說</li></ul>
+</article><article class="card" id="c15" data-g="甲、教義與修證（1–22）" data-k="15 信仰 有關各種信仰之用語：①通說；②各種信仰 ①通說 ②各種信仰">
+<div class="chead"><span class="cnum">15</span><h3>信仰</h3></div>
+<p class="cdesc">有關各種信仰之用語：①通說；②各種信仰</p>
+<ul class="subs"><li class="">①通說</li><li class="">②各種信仰</li></ul>
+</article><article class="card" id="c16" data-g="甲、教義與修證（1–22）" data-k="16 儀禮 有關佛事、僧眾儀式作法之用語：①通說；②佛事；③作法；④僧眾行儀 ①通說 ②佛事 ③作法 ④僧眾行儀">
+<div class="chead"><span class="cnum">16</span><h3>儀禮</h3></div>
+<p class="cdesc">有關佛事、僧眾儀式作法之用語：①通說；②佛事；③作法；④僧眾行儀</p>
+<ul class="subs"><li class="">①通說</li><li class="">②佛事</li><li class="">③作法</li><li class="">④僧眾行儀</li></ul>
+</article><article class="card" id="c17" data-g="甲、教義與修證（1–22）" data-k="17 事相 有關密宗四度加行、灌頂行法之用語：①通說；②行法；③四度加行；④護摩；⑤灌頂；⑥其他 ①通說 ②行法 ③四度加行 ④護摩 ⑤灌頂 ⑥其他">
+<div class="chead"><span class="cnum">17</span><h3>事相</h3></div>
+<p class="cdesc">有關密宗四度加行、灌頂行法之用語：①通說；②行法；③四度加行；④護摩；⑤灌頂；⑥其他</p>
+<ul class="subs"><li class="">①通說</li><li class="">②行法</li><li class="">③四度加行</li><li class="">④護摩</li><li class="">⑤灌頂</li><li class="">⑥其他</li></ul>
+</article><article class="card" id="c18" data-g="甲、教義與修證（1–22）" data-k="18 曼陀羅 有關密宗本尊、曼荼羅之用語：①通說；②各說 ①通說 ②各說">
+<div class="chead"><span class="cnum">18</span><h3>曼陀羅</h3></div>
+<p class="cdesc">有關密宗本尊、曼荼羅之用語：①通說；②各說</p>
+<ul class="subs"><li class="">①通說</li><li class="">②各說</li></ul>
+</article><article class="card" id="c19" data-g="甲、教義與修證（1–22）" data-k="19 印契 有關密宗印契（手印）之用語：①通說；②各說 ①通說 ②各說">
+<div class="chead"><span class="cnum">19</span><h3>印契</h3></div>
+<p class="cdesc">有關密宗印契（手印）之用語：①通說；②各說</p>
+<ul class="subs"><li class="">①通說</li><li class="">②各說</li></ul>
+</article><article class="card" id="c20" data-g="甲、教義與修證（1–22）" data-k="20 陀羅尼 有關陀羅尼之用語（「純密」「雜密」為日本密教判教分類語；民間禁咒方術與密教儀軌程序分見 22、17；經中咒語條目（非獨立陀羅尼經者）亦入此類，不歸入10佛或22咒術）：①通說；②真言（純密）；③明咒（雜密）；④其他 ①通說 ②真言（純密） ③明咒（雜密） ④其他">
+<div class="chead"><span class="cnum">20</span><h3>陀羅尼</h3></div>
+<p class="cdesc">有關陀羅尼之用語（「純密」「雜密」為日本密教判教分類語；民間禁咒方術與密教儀軌程序分見 22、17；經中咒語條目（非獨立陀羅尼經者）亦入此類，不歸入10佛或22咒術）：①通說；②真言（純密）；③明咒（雜密）；④其他</p>
+<ul class="subs"><li class="">①通說</li><li class="">②真言（純密）</li><li class="">③明咒（雜密）</li><li class="">④其他</li></ul>
+</article><article class="card" id="c21" data-g="甲、教義與修證（1–22）" data-k="21 外教 有關婆羅門教、印度諸學派、儒教、道教、神道之用語：①通說；②婆羅門；③印度諸學派；④儒教；⑤道教；⑥神道；⑦其他 ①通說 ②婆羅門 ③印度諸學派 ④儒教 ⑤道教 ⑥神道 ⑦其他">
+<div class="chead"><span class="cnum">21</span><h3>外教</h3></div>
+<p class="cdesc">有關婆羅門教、印度諸學派、儒教、道教、神道之用語：①通說；②婆羅門；③印度諸學派；④儒教；⑤道教；⑥神道；⑦其他</p>
+<ul class="subs"><li class="">①通說</li><li class="">②婆羅門</li><li class="">③印度諸學派</li><li class="">④儒教</li><li class="">⑤道教</li><li class="">⑥神道</li><li class="">⑦其他</li></ul>
+</article><article class="card" id="c22" data-g="甲、教義與修證（1–22）" data-k="22 咒術 有關幻化、咒術與民間禁咒方術之用語（密教陀羅尼與儀軌行法分入 20、17）：①通說；②幻化；③禁咒與方術* ①通說 ②幻化 ③禁咒與方術*">
+<div class="chead"><span class="cnum">22</span><h3>咒術</h3></div>
+<p class="cdesc">有關幻化、咒術與民間禁咒方術之用語（密教陀羅尼與儀軌行法分入 20、17）：①通說；②幻化；③禁咒與方術*</p>
+<ul class="subs"><li class="">①通說</li><li class="">②幻化</li><li class="star">③禁咒與方術*</li></ul>
+</article></div></div><div class="gsec" data-g="乙、世間與世俗（23–40）"><div class="gtitle">乙、世間與世俗（23–40）</div><div class="grid"><article class="card" id="c23" data-g="乙、世間與世俗（23–40）" data-k="23 天文、曆數 有關天文、時節、算數、度量衡之用語：①通說；②日月星宿；③氣象；④時分；⑤歲月；⑥宿曜曆及吉凶日；⑦方位；⑧算數；⑨度量衡 ①通說 ②日月星宿 ③氣象 ④時分 ⑤歲月 ⑥宿曜曆及吉凶日 ⑦方位 ⑧算數 ⑨度量衡">
+<div class="chead"><span class="cnum">23</span><h3>天文、曆數</h3></div>
+<p class="cdesc">有關天文、時節、算數、度量衡之用語：①通說；②日月星宿；③氣象；④時分；⑤歲月；⑥宿曜曆及吉凶日；⑦方位；⑧算數；⑨度量衡</p>
+<ul class="subs"><li class="">①通說</li><li class="">②日月星宿</li><li class="">③氣象</li><li class="">④時分</li><li class="">⑤歲月</li><li class="">⑥宿曜曆及吉凶日</li><li class="">⑦方位</li><li class="">⑧算數</li><li class="">⑨度量衡</li></ul>
+</article><article class="card" id="c24" data-g="乙、世間與世俗（23–40）" data-k="24 地理 有關地理、地名之用語：①通說；②地名；③山名；④水名；⑤園林名 ①通說 ②地名 ③山名 ④水名 ⑤園林名">
+<div class="chead"><span class="cnum">24</span><h3>地理</h3></div>
+<p class="cdesc">有關地理、地名之用語：①通說；②地名；③山名；④水名；⑤園林名</p>
+<ul class="subs"><li class="">①通說</li><li class="">②地名</li><li class="">③山名</li><li class="">④水名</li><li class="">⑤園林名</li></ul>
+</article><article class="card" id="c25" data-g="乙、世間與世俗（23–40）" data-k="25 動物 有關動物之用語：①通說；②各說 ①通說 ②各說">
+<div class="chead"><span class="cnum">25</span><h3>動物</h3></div>
+<p class="cdesc">有關動物之用語：①通說；②各說</p>
+<ul class="subs"><li class="">①通說</li><li class="">②各說</li></ul>
+</article><article class="card" id="c26" data-g="乙、世間與世俗（23–40）" data-k="26 植物 有關植物之用語：①通說；②各說 ①通說 ②各說">
+<div class="chead"><span class="cnum">26</span><h3>植物</h3></div>
+<p class="cdesc">有關植物之用語：①通說；②各說</p>
+<ul class="subs"><li class="">①通說</li><li class="">②各說</li></ul>
+</article><article class="card" id="c27" data-g="乙、世間與世俗（23–40）" data-k="27 礦物 有關礦物之用語：①通說；②各說 ①通說 ②各說">
+<div class="chead"><span class="cnum">27</span><h3>礦物</h3></div>
+<p class="cdesc">有關礦物之用語：①通說；②各說</p>
+<ul class="subs"><li class="">①通說</li><li class="">②各說</li></ul>
+</article><article class="card" id="c28" data-g="乙、世間與世俗（23–40）" data-k="28 物理 有關色法與自然物質現象之用語（置於佛典色法與四大極微分析脈絡理解；原釋義謂「編者認為與物理、化學相涉」）：①通說；②色；③形狀；④聲音；⑤光熱 ①通說 ②色 ③形狀 ④聲音 ⑤光熱">
+<div class="chead"><span class="cnum">28</span><h3>物理</h3></div>
+<p class="cdesc">有關色法與自然物質現象之用語（置於佛典色法與四大極微分析脈絡理解；原釋義謂「編者認為與物理、化學相涉」）：①通說；②色；③形狀；④聲音；⑤光熱</p>
+<ul class="subs"><li class="">①通說</li><li class="">②色</li><li class="">③形狀</li><li class="">④聲音</li><li class="">⑤光熱</li></ul>
+</article><article class="card" id="c29" data-g="乙、世間與世俗（23–40）" data-k="29 論理 有關因明與一般論理、辯論法之用語：①因明；②論理學與辯論法* ①因明 ②論理學與辯論法*">
+<div class="chead"><span class="cnum">29</span><h3>論理</h3></div>
+<p class="cdesc">有關因明與一般論理、辯論法之用語：①因明；②論理學與辯論法*</p>
+<ul class="subs"><li class="">①因明</li><li class="star">②論理學與辯論法*</li></ul>
+</article><article class="card" id="c30" data-g="乙、世間與世俗（23–40）" data-k="30 心理 有關心識活動與心理現象之用語（在佛典中多屬心王、心所與認識作用之分析，非近代實驗心理學；原釋義謂「編者認為與心理學相涉」） ">
+<div class="chead"><span class="cnum">30</span><h3>心理</h3></div>
+<p class="cdesc">有關心識活動與心理現象之用語（在佛典中多屬心王、心所與認識作用之分析，非近代實驗心理學；原釋義謂「編者認為與心理學相涉」）</p>
+<p class="nosub">（不分細目）</p>
+</article><article class="card" id="c31" data-g="乙、世間與世俗（23–40）" data-k="31 倫理 有關倫理、道德之用語（如恩義等） ">
+<div class="chead"><span class="cnum">31</span><h3>倫理</h3></div>
+<p class="cdesc">有關倫理、道德之用語（如恩義等）</p>
+<p class="nosub">（不分細目）</p>
+</article><article class="card" id="c32" data-g="乙、世間與世俗（23–40）" data-k="32 教育 有關教育之用語 ">
+<div class="chead"><span class="cnum">32</span><h3>教育</h3></div>
+<p class="cdesc">有關教育之用語</p>
+<p class="nosub">（不分細目）</p>
+</article><article class="card" id="c33" data-g="乙、世間與世俗（23–40）" data-k="33 生理、衛生 有關生理與衛生之用語：①通說；②身體；③出生；④生理；⑤衛生 ①通說 ②身體 ③出生 ④生理 ⑤衛生">
+<div class="chead"><span class="cnum">33</span><h3>生理、衛生</h3></div>
+<p class="cdesc">有關生理與衛生之用語：①通說；②身體；③出生；④生理；⑤衛生</p>
+<ul class="subs"><li class="">①通說</li><li class="">②身體</li><li class="">③出生</li><li class="">④生理</li><li class="">⑤衛生</li></ul>
+</article><article class="card" id="c34" data-g="乙、世間與世俗（23–40）" data-k="34 醫術、藥學 有關醫術、藥學之用語：①通說；②療法；③病名；④藥 ①通說 ②療法 ③病名 ④藥">
+<div class="chead"><span class="cnum">34</span><h3>醫術、藥學</h3></div>
+<p class="cdesc">有關醫術、藥學之用語：①通說；②療法；③病名；④藥</p>
+<ul class="subs"><li class="">①通說</li><li class="">②療法</li><li class="">③病名</li><li class="">④藥</li></ul>
+</article><article class="card" id="c35" data-g="乙、世間與世俗（23–40）" data-k="35 民族 有關民族、族群與種族之用語：①民族名*；②種族；③其他 ①民族名* ②種族 ③其他">
+<div class="chead"><span class="cnum">35</span><h3>民族</h3></div>
+<p class="cdesc">有關民族、族群與種族之用語：①民族名*；②種族；③其他</p>
+<ul class="subs"><li class="star">①民族名*</li><li class="">②種族</li><li class="">③其他</li></ul>
+</article><article class="card" id="c36" data-g="乙、世間與世俗（23–40）" data-k="36 社會 有關家族、身分、階級等之用語：①通說；②家族；③身分；④階級；⑤其他（淫女、盜賊、囚人、黃門等） ①通說 ②家族 ③身分 ④階級 ⑤其他（淫女、盜賊、囚人、黃門等）">
+<div class="chead"><span class="cnum">36</span><h3>社會</h3></div>
+<p class="cdesc">有關家族、身分、階級等之用語：①通說；②家族；③身分；④階級；⑤其他（淫女、盜賊、囚人、黃門等）</p>
+<ul class="subs"><li class="">①通說</li><li class="">②家族</li><li class="">③身分</li><li class="">④階級</li><li class="">⑤其他（淫女、盜賊、囚人、黃門等）</li></ul>
+</article><article class="card" id="c37" data-g="乙、世間與世俗（23–40）" data-k="37 政治 有關政治、法制、軍事之用語：①通說；②行政；③法律；④軍事 ①通說 ②行政 ③法律 ④軍事">
+<div class="chead"><span class="cnum">37</span><h3>政治</h3></div>
+<p class="cdesc">有關政治、法制、軍事之用語：①通說；②行政；③法律；④軍事</p>
+<ul class="subs"><li class="">①通說</li><li class="">②行政</li><li class="">③法律</li><li class="">④軍事</li></ul>
+</article><article class="card" id="c38" data-g="乙、世間與世俗（23–40）" data-k="38 產業、經濟 有關一般產業、經濟之用語：①通說；②職業；③財政；④財物 ①通說 ②職業 ③財政 ④財物">
+<div class="chead"><span class="cnum">38</span><h3>產業、經濟</h3></div>
+<p class="cdesc">有關一般產業、經濟之用語：①通說；②職業；③財政；④財物</p>
+<ul class="subs"><li class="">①通說</li><li class="">②職業</li><li class="">③財政</li><li class="">④財物</li></ul>
+</article><article class="card" id="c39" data-g="乙、世間與世俗（23–40）" data-k="39 風習 有關飲食、衣服、風俗之用語：①通說；②食物；③調味品；④飲料；⑤衣服；⑥裁縫；⑦風俗；⑧娛樂 ①通說 ②食物 ③調味品 ④飲料 ⑤衣服 ⑥裁縫 ⑦風俗 ⑧娛樂">
+<div class="chead"><span class="cnum">39</span><h3>風習</h3></div>
+<p class="cdesc">有關飲食、衣服、風俗之用語：①通說；②食物；③調味品；④飲料；⑤衣服；⑥裁縫；⑦風俗；⑧娛樂</p>
+<ul class="subs"><li class="">①通說</li><li class="">②食物</li><li class="">③調味品</li><li class="">④飲料</li><li class="">⑤衣服</li><li class="">⑥裁縫</li><li class="">⑦風俗</li><li class="">⑧娛樂</li></ul>
+</article><article class="card" id="c40" data-g="乙、世間與世俗（23–40）" data-k="40 言語 有關語言種類、文字、文法、翻譯之用語及梵語、巴利語等音譯名詞：①通說；②種類；③文字；④文法；⑤翻譯；⑥音譯名詞；⑦其他 ①通說 ②種類 ③文字 ④文法 ⑤翻譯 ⑥音譯名詞 ⑦其他">
+<div class="chead"><span class="cnum">40</span><h3>言語</h3></div>
+<p class="cdesc">有關語言種類、文字、文法、翻譯之用語及梵語、巴利語等音譯名詞：①通說；②種類；③文字；④文法；⑤翻譯；⑥音譯名詞；⑦其他</p>
+<ul class="subs"><li class="">①通說</li><li class="">②種類</li><li class="">③文字</li><li class="">④文法</li><li class="">⑤翻譯</li><li class="">⑥音譯名詞</li><li class="">⑦其他</li></ul>
+</article></div></div><div class="gsec" data-g="丙、文化、典籍與雜語（41–50）"><div class="gtitle">丙、文化、典籍與雜語（41–50）</div><div class="grid"><article class="card" id="c41" data-g="丙、文化、典籍與雜語（41–50）" data-k="41 名數 以數目合成之用語。本類改作「跨類形式標籤類」：主詞先按義入主題類（如教理、惑業等），本類僅彙列詞目與其主收類之索引號，不另編重複釋義。（不分細目） ">
+<div class="chead"><span class="cnum">41</span><h3>名數</h3></div>
+<p class="cdesc">以數目合成之用語。本類改作「跨類形式標籤類」：主詞先按義入主題類（如教理、惑業等），本類僅彙列詞目與其主收類之索引號，不另編重複釋義。（不分細目）</p>
+<p class="nosub">（不分細目）</p>
+</article><article class="card" id="c42" data-g="丙、文化、典籍與雜語（41–50）" data-k="42 典籍 有關一般典籍之用語（含品名）：①通說；②書名；③引用書名；④品名 ①通說 ②書名 ③引用書名 ④品名">
+<div class="chead"><span class="cnum">42</span><h3>典籍</h3></div>
+<p class="cdesc">有關一般典籍之用語（含品名）：①通說；②書名；③引用書名；④品名</p>
+<ul class="subs"><li class="">①通說</li><li class="">②書名</li><li class="">③引用書名</li><li class="">④品名</li></ul>
+</article><article class="card" id="c43" data-g="丙、文化、典籍與雜語（41–50）" data-k="43 紀年 有關紀年與王朝斷代之語：①年號；②干支；③王朝* ①年號 ②干支 ③王朝*">
+<div class="chead"><span class="cnum">43</span><h3>紀年</h3></div>
+<p class="cdesc">有關紀年與王朝斷代之語：①年號；②干支；③王朝*</p>
+<ul class="subs"><li class="">①年號</li><li class="">②干支</li><li class="star">③王朝*</li></ul>
+</article><article class="card" id="c44" data-g="丙、文化、典籍與雜語（41–50）" data-k="44 文藝 譬喻、因緣、詩頌等與文藝有關之用語：①通說；②本生；③因緣；④譬喻；⑤文疏；⑥詩偈 ①通說 ②本生 ③因緣 ④譬喻 ⑤文疏 ⑥詩偈">
+<div class="chead"><span class="cnum">44</span><h3>文藝</h3></div>
+<p class="cdesc">譬喻、因緣、詩頌等與文藝有關之用語：①通說；②本生；③因緣；④譬喻；⑤文疏；⑥詩偈</p>
+<ul class="subs"><li class="">①通說</li><li class="">②本生</li><li class="">③因緣</li><li class="">④譬喻</li><li class="">⑤文疏</li><li class="">⑥詩偈</li></ul>
+</article><article class="card" id="c45" data-g="丙、文化、典籍與雜語（41–50）" data-k="45 音樂 有關音樂之用語：①通說；②音聲律品；③調子；④聲譜；⑤典目；⑥樂器 ①通說 ②音聲律品 ③調子 ④聲譜 ⑤典目 ⑥樂器">
+<div class="chead"><span class="cnum">45</span><h3>音樂</h3></div>
+<p class="cdesc">有關音樂之用語：①通說；②音聲律品；③調子；④聲譜；⑤典目；⑥樂器</p>
+<ul class="subs"><li class="">①通說</li><li class="">②音聲律品</li><li class="">③調子</li><li class="">④聲譜</li><li class="">⑤典目</li><li class="">⑥樂器</li></ul>
+</article><article class="card" id="c46" data-g="丙、文化、典籍與雜語（41–50）" data-k="46 建築 有關建築之用語：①通說；②種類；③規物；④技法；⑤堂舍 ①通說 ②種類 ③規物 ④技法 ⑤堂舍">
+<div class="chead"><span class="cnum">46</span><h3>建築</h3></div>
+<p class="cdesc">有關建築之用語：①通說；②種類；③規物；④技法；⑤堂舍</p>
+<ul class="subs"><li class="">①通說</li><li class="">②種類</li><li class="">③規物</li><li class="">④技法</li><li class="">⑤堂舍</li></ul>
+</article><article class="card" id="c47" data-g="丙、文化、典籍與雜語（41–50）" data-k="47 圖象 有關佛、菩薩形相繪畫、雕刻之用語：①通說；②繪畫；③雕刻 ①通說 ②繪畫 ③雕刻">
+<div class="chead"><span class="cnum">47</span><h3>圖象</h3></div>
+<p class="cdesc">有關佛、菩薩形相繪畫、雕刻之用語：①通說；②繪畫；③雕刻</p>
+<ul class="subs"><li class="">①通說</li><li class="">②繪畫</li><li class="">③雕刻</li></ul>
+</article><article class="card" id="c48" data-g="丙、文化、典籍與雜語（41–50）" data-k="48 工藝 有關美術工藝之用語：①通說；②題目；③形象；④素材；⑤技巧 ①通說 ②題目 ③形象 ④素材 ⑤技巧">
+<div class="chead"><span class="cnum">48</span><h3>工藝</h3></div>
+<p class="cdesc">有關美術工藝之用語：①通說；②題目；③形象；④素材；⑤技巧</p>
+<ul class="subs"><li class="">①通說</li><li class="">②題目</li><li class="">③形象</li><li class="">④素材</li><li class="">⑤技巧</li></ul>
+</article><article class="card" id="c49" data-g="丙、文化、典籍與雜語（41–50）" data-k="49 器物 有關器具、佛具之用語：①通說；②佛具；③器具 ①通說 ②佛具 ③器具">
+<div class="chead"><span class="cnum">49</span><h3>器物</h3></div>
+<p class="cdesc">有關器具、佛具之用語：①通說；②佛具；③器具</p>
+<ul class="subs"><li class="">①通說</li><li class="">②佛具</li><li class="">③器具</li></ul>
+</article><article class="card" id="c50" data-g="丙、文化、典籍與雜語（41–50）" data-k="50 雜語 不屬以上四十九類之詞彙 ">
+<div class="chead"><span class="cnum">50</span><h3>雜語</h3></div>
+<p class="cdesc">不屬以上四十九類之詞彙</p>
+<p class="nosub">（不分細目）</p>
+</article></div></div>
+
+<h2 class="sec" id="collation">五疑難詞校勘備註</h2>
+<p style="font-size:14.5px;color:var(--ink-soft);margin:0 0 4px;">下列五詞見於原表各類。右欄為就本地 CBETA《大正藏》T01–T85 全文文本逐字檢索所得之文例佐證；須特別說明：<strong>《大藏經索引》別卷原書未收於本地電子經庫</strong>，故經文「0 次」僅表示該詞未見於《大正藏》正文，不能據以判定索引原刊必無此詞。王雷泉文中所錄原表亦作此五詞（規物、音聲律品、典目、題目、文疏），可確認非整理者誤錄；五詞仍建議<strong>存原詞、加校記，待核原書</strong>。</p>
+<table>
+<caption>表 1　《大藏經索引》五十類表五疑難詞校勘備註與《大正藏》文例佐證</caption>
+<thead><tr><th style="width:9%">原詞</th><th style="width:13%">所在類目</th><th style="width:32%">原表校記</th><th>《大正藏》全文檢索佐證</th></tr></thead>
+<tbody>
+<tr>
+<td class="nw">規物</td><td class="nl">46 建築 ③</td>
+<td>疑為「規摸」／「規模」之誤寫，或指建築圖樣、法式。建議存原詞，加校記待核原書。</td><td>「規物」0 檔 0 次；「規摸」6 檔 8 次（如 T51n2087《大唐西域記》「輪文雖暗，規摸可察」；T53n2122《法苑珠林》「既至山所規摸形製」）；「規模」38 檔 50 次（如 T30n1579《瑜伽師地論》「規模宏壯」）。二字音形相近，佐證誤寫之推測，惟索引類目原字仍須核對原刊。</td></tr><tr>
+<td class="nw">音聲律品</td><td class="nl">45 音樂 ②</td>
+<td>疑為「音聲律呂」之省，或「品」指聲調品類。建議存原詞，加校記待核。</td><td>「音聲律品」0 檔 0 次；「律呂」15 檔 16 次（如 T03n0190《佛本行集經》「宮商律呂，舞歌戲笑」；T46n1912《止觀輔行傳弘決》「不取律呂之律」）。「音聲律呂」為習見連文，然「品」字是否原作「呂」未可逕定。</td></tr><tr>
+<td class="nw">典目</td><td class="nl">45 音樂 ⑤</td>
+<td>疑為「曲目」之誤，或指樂典之目錄。建議存原詞，加校記待核。</td><td>「典目」1 檔 1 次，見 T14n0425《賢劫經》「初中至竟習法典目」，其義為經典品目，與音樂類「曲目」不同；「曲目」0 檔 0 次。是故「典目」自有經文用例，不可逕改，宜存原詞並核索引原書之定義。</td></tr><tr>
+<td class="nw">題目</td><td class="nl">48 工藝 ②</td>
+<td>疑為「題額」或「題銘」之省，或指工藝品上的標題文字。建議存原詞，加校記待核原書。</td><td>「題目」133 檔 290 次，多為經題、標目之義（如 T33n1702《金剛經纂要刊定記》「初標題目」）；「題額」11 檔 28 次（如 T50n2061《宋高僧傳》「見一院題額云『金剛般若寺』」）；「題銘」0 檔 0 次。工藝類之言「題」與匾額、題識相近，仍以待核為宜。</td></tr><tr>
+<td class="nw">文疏</td><td class="nl">44 文藝 ⑤</td>
+<td>即疏文，指佛教願文、表疏等文體。建議存原詞，加校記待核原書。</td><td>「文疏」39 檔 71 次（如 T33n1713《般若心經略疏連珠記》「五、解文疏」；T34n1720《法華玄論》「早日著文疏已兩兼之」）；「疏文」45 檔 823 次。二詞並行，指疏釋、願文、表疏一類文體，與「文藝」類收錄範圍相合。</td></tr>
+</tbody>
+</table>
+
+<h2 class="sec" id="wang">王雷泉〈日本新編《大藏經索引》介紹〉全文轉錄</h2>
+<div class="intro">
+<p class="src-note">轉錄說明：依繁體字轉寫，存原文用字（如「大正新修大藏經」之「修」）；梵文轉寫 <em>Yogācārabhūmi</em>、<em>Dharmottara</em> 保留原貌。原文「茲將已刊三十一冊索引與對應《大正藏》諸部，條列如次」後之部類對照表未見於本次所錄文本，故從闕；末尾「歲在丙午冬月」為干支紀年。下文「五十類目開列如下」即本頁之首章依據，末附原表與整理版逐類對勘。</p>
+<p class="author">王雷泉</p>
+<p>佛學素稱難治。典籍浩如煙海，名相繁複玄微，每令初學望洋興嘆，莫尋津路。凡欲研治一專題，非遍讀全藏，無以蒐羅完備資料；縱得從容披覽群經，若無深厚佛學根柢，亦難洞徹問題本質。千載以來，《出三藏記集》《閱藏知津》《三藏法數》《佛學大辭典》《佛書子目引得》諸工具書遞相出世，為歷世學人省卻無量心力。然論其搜羅之廣博、檢索之便捷、收效之宏捷，則當首推日本新編《大藏經索引》。</p>
+<p>今已刊行之《大藏經索引》，系據日本《大正新修大藏經》前五十五冊纂輯之內容索引，煌煌三十一冊，為卷帙浩繁之巨製。此項工程由日本大藏經學術研究會主持，邀集大谷大學、高野山大學、駒澤大學、大正大學、立正大學、龍谷大學六所佛教大學分任編撰。</p>
+<p>斯役首以小野玄妙博士（《佛書解說大辭典》作者）為總持，始於一九四三年，先後刊出阿含部、目錄部、法華部索引各一冊。其後以小野博士歸寂，復遭第二次世界大戰之擾，編務中輟。迨一九五六年，六校重議續辦，擬將《大正新修大藏經》所收印度、中國、日本三地撰述共八十五冊，悉數編為四十八冊索引。茲將已刊三十一冊索引與對應《大正藏》諸部，條列如次：</p>
+<p>本索引融目錄題解、引得、辭書三者之長，並廣納國際佛學研究之新獲。</p>
+<p><strong>第一，以全藏內容索引之體，便學者考索名相。</strong> 研究者可藉此迅捷檢得法相、名數、人地名物之出處，並得窺一術語在某部經典中之用例、定義、異名，以及各宗派對此名相之詮釋。正文依日語五十音順編排，兼附分類項目索引、梵語（含佛教梵語、巴利語）索引；為便利漢土學人，復增漢字筆畫、四角號碼二種檢字。舉例而言，若欲尋「三智」於般若部之出處，頃刻之間，即可檢得大正藏第六卷第八七一頁中欄、第七卷第三三七頁中欄、第六九五頁上欄諸處。</p>
+<p><strong>第二，實為閱藏入門之津梁。</strong> 書中詳載每部經典之內容梗概與版本源流；其典籍解題，尤能扼要辨析同部諸經之性質、宗派歸趣。編者又吸收國際學界最新成果，臚列漢譯經典所據梵文原典及近年出土寫本，並儘可能附以羅馬字轉寫。如索引第八冊《經集部（上）》解題，述及佛教修行實踐之禪經群，舉《修行道地經》與《達摩多羅禪經》二種，二經梵本原名同為 <em>Yogācārabhūmi</em>，音譯或作瑜伽遮復彌、庾伽遮羅浮迷，意譯即修行道地。二者皆屬說一切有部禪法，與後世《瑜伽師地論》題名相同，足見二者法系淵源有相承之跡。題解復指出，達摩多羅（Dharmottara）之名，或與禪宗初祖菩提達摩名號之起源相涉。凡此諸端，皆足啓發學人作更深層之探賾。</p>
+<p><strong>第三，全書最大特色，在於將佛典一切名相概念區分為五十大類。</strong> 編者凡例有言：「名詞之選擇，不限於佛教術語，儘量蒐羅人文、社會、自然等學術用語，以及有助於了解當時自然與社會狀態之術語。」學者依專題檢索，既可獲知相關內容在藏經中之頁碼，亦可橫向比觀各宗派對同一問題之異同。</p>
+<p>五十類目開列如下：</p>
+<ol class="orig">
+<li>一、<strong>教說</strong>。經典分類名目：①通說 ②三藏 ③九分教 ④十二分教</li>
+<li>二、<strong>教判</strong>。大乘小乘、一乘三乘、密宗及各宗判教之用語：①通說 ②大、小乘 ③一、三乘 ④各說</li>
+<li>三、<strong>教理</strong>。表顯教理之術語，如三法印、空、中、緣起、佛性、如來藏等：①通說 ②各說</li>
+<li>四、<strong>法相</strong>。詮釋宇宙萬象與本體之名稱，與五位諸法相關：①通說 ②色法 ③心法 ④非色非心法</li>
+<li>五、<strong>惑業</strong>。闡釋輪迴惑障、業道之用語（緣起、因果除外）：①通說 ②惑 ③業 ④苦</li>
+<li>六、<strong>行位</strong>。標示修行位次、斷惑證理得果之用語：①通說 ②凡夫位 ③聲聞緣覺位 ④菩薩位</li>
+<li>七、<strong>戒律</strong>。戒律種類、細目、持犯等用語：①通說 ②各說</li>
+<li>八、<strong>禪觀</strong>。一般禪定、三昧、觀法之用語：①通說 ②禪定 ③觀法</li>
+<li>九、<strong>世界</strong>。三界、六道等用語：①通說（含三界六道、二十五有）②天 ③人 ④地獄 ⑤餓鬼 ⑥畜生 ⑦阿修羅 ⑧其他</li>
+<li>十、<strong>佛</strong>。佛之德性、身土、佛名、諸尊用語：①通說 ②德性 ③佛身 ④佛土 ⑤佛名 ⑥諸尊</li>
+<li>十一、<strong>人名</strong>。依身分類之固有名詞：①比丘、比丘尼 ②優婆塞、優婆夷 ③仙人 ④外道 ⑤菩薩 ⑥其他</li>
+<li>十二、<strong>教派</strong>。學派、宗派用語：①學派 ②宗派</li>
+<li>十三、<strong>教團</strong>。僧伽、教團法規及僧階用語：①通說 ②法規 ③僧階 ④其他</li>
+<li>十四、<strong>寺院</strong>。寺院相關用語：①通說 ②各說</li>
+<li>十五、<strong>信仰</strong>。各類信仰用語：①通說 ②各種信仰</li>
+<li>十六、<strong>儀禮</strong>。佛事、僧眾儀式作法用語：①通說 ②佛事 ③作法 ④僧眾行儀</li>
+<li>十七、<strong>事相</strong>。密宗四度加行、灌頂行法用語：①通說 ②行法 ③四度加行 ④護摩 ⑤灌頂 ⑥其他</li>
+<li>十八、<strong>曼陀羅</strong>。密宗本尊、曼荼羅用語：①通說 ②各說</li>
+<li>十九、<strong>印契</strong>。密宗印契（手印）用語：①通說 ②各說</li>
+<li>二十、<strong>陀羅尼</strong>。陀羅尼相關用語：①通說 ②真言（純密）③明咒（雜密）④其他</li>
+<li>二十一、<strong>外教</strong>。婆羅門教、印度諸學派、儒教、道教、神道用語：①通說 ②婆羅門 ③印度諸學派 ④儒教 ⑤道教 ⑥神道 ⑦其他</li>
+<li>二十二、<strong>咒術</strong>。幻化、咒術用語：①通說 ②幻化 ③咒術</li>
+<li>二十三、<strong>天文、歷數</strong>。天文、時節、算數、度量衡用語：①通說 ②日月星宿 ③氣象 ④時分 ⑤歲月 ⑥宿曜曆及吉凶日 ⑦方位 ⑧算數 ⑨度量衡</li>
+<li>二十四、<strong>地理</strong>。地理、地名用語：①通說 ②地名 ③山名 ④水名 ⑤園林名</li>
+<li>二十五、<strong>動物</strong>。動物用語：①通說 ②各說</li>
+<li>二十六、<strong>植物</strong>。植物用語：①通說 ②各說</li>
+<li>二十七、<strong>礦物</strong>。礦物用語：①通說 ②各說</li>
+<li>二十八、<strong>物理</strong>。近似物理、化學之用語：①通說 ②色 ③形狀 ④聲音 ⑤光熱</li>
+<li>二十九、<strong>論理</strong>。因明、論理學用語：①因明 ②論理</li>
+<li>三十、<strong>心理</strong>。近似心理學之用語</li>
+<li>三十一、<strong>倫理</strong>。倫理、道德用語（如恩義等）</li>
+<li>三十二、<strong>教育</strong>。教育相關用語</li>
+<li>三十三、<strong>生理、衛生</strong>。生理與衛生用語：①通說 ②身體 ③出生 ④生理 ⑤衛生</li>
+<li>三十四、<strong>醫術、藥學</strong>。醫術、藥學用語：①通說 ②療法 ③病名 ④藥</li>
+<li>三十五、<strong>民族</strong>。民族、種族用語：①民族 ②種族 ③其他</li>
+<li>三十六、<strong>社會</strong>。家族、身分、階級等用語：①通說 ②家族 ③身分 ④階級 ⑤其他（淫女、盜賊、囚人、黃門等）</li>
+<li>三十七、<strong>政治</strong>。政治、法制、軍事用語：①通說 ②行政 ③法律 ④軍事</li>
+<li>三十八、<strong>產業、經濟</strong>。一般產業、經濟用語：①通說 ②職業 ③財政 ④財物</li>
+<li>三十九、<strong>風習</strong>。飲食、衣服、風俗用語：①通說 ②食物 ③調味品 ④飲料 ⑤衣服 ⑥裁縫 ⑦風俗 ⑧娛樂</li>
+<li>四十、<strong>言語</strong>。語言種類、文字、文法、翻譯及梵語、巴利語音譯名詞：①通說 ②種類 ③文字 ④文法 ⑤翻譯 ⑥音譯名詞 ⑦其他</li>
+<li>四十一、<strong>名數</strong>。以數目合成之用語</li>
+<li>四十二、<strong>典籍</strong>。一般典籍用語（含品名）：①通說 ②書名 ③引用書名 ④品名</li>
+<li>四十三、<strong>紀年</strong>。年號、干支、王朝等用語</li>
+<li>四十四、<strong>文藝</strong>。譬喻、因緣、詩頌等文藝用語：①通說 ②本生 ③因緣 ④譬喻 ⑤文疏 ⑥詩偈</li>
+<li>四十五、<strong>音樂</strong>。音樂用語：①通說 ②音聲律品 ③調子 ④聲譜 ⑤典目 ⑥樂器</li>
+<li>四十六、<strong>建築</strong>。建築用語：①通說 ②種類 ③規物 ④技法 ⑤堂舍</li>
+<li>四十七、<strong>圖象</strong>。佛菩薩形相繪畫、雕刻用語：①通說 ②繪畫 ③雕刻</li>
+<li>四十八、<strong>工藝</strong>。美術工藝用語：①通說 ②題目 ③形象 ④素材 ⑤技巧</li>
+<li>四十九、<strong>器物</strong>。器具、佛具用語：①通說 ②佛具 ③器具</li>
+<li>五十、<strong>雜語</strong>。不屬以上四十九類之詞彙</li>
+</ol>
+<p>上述五十類目，體現日本佛學界之研究格局。惟其中部分分類，未必盡契中土學術之傳統。作為大型工具書，此索引篳路藍縷，於汪洋藏海之中條分縷析，為後學研經闢出坦途，其功誠不可沒。</p>
+<p>然須明辨者：斯書畢竟僅為索引。條目分綴，平鋪羅列，若唯恃此書以為門徑，終不能貫通一經大義。欲於「千條萬緒中綜會，而尋其統系，得其通理」（熊十力《佛家名相通釋》），則有待於專門義理之著述與參考典籍。</p>
+<h3 class="app-t">附錄：方法論與學術史反思</h3>
+<h4 class="sub-h">一、索引之性質與限度</h4>
+<p>工具書者，學海之舟楫，而非學術之究竟。索引之於藏經，猶地圖之於山川：可標示津梁徑路，指示名相所在，卻無法替代親履藏海、體究義理之實踐。佛典索引之功用，在於「分」——將渾融圓滿之佛法，析為五十門類，以便檢尋；其局限亦在於「分」——圓融無礙之教理，散落於單條詞目之間，難復全體氣象。善用之者，當知「得魚忘筌」之旨：借索引以啟門戶，終須超越條目拘限，直探經論奧蘊。</p>
+<h4 class="sub-h">二、分類體系之知識論蘊涵</h4>
+<p>五十類目看似編纂技術之安排，實則寄寓特定知識立場。古印度有「五明」之學：內明、因明、聲明、醫方明、工巧明。此五十類，可視為五明之學在現代學術框架下的展開。編者廣納天文、地理、動植、醫藥、政經諸科，正體現大乘「佛法不離世間法」之精神。但亦須留意：以近代西方學科範疇比附古印度佛典，不免有削足適履之弊。如「心理」「物理」「論理」諸目，雖與佛家心識、色法、因明有近似之處，概念底蘊實有分別。此正為比較佛學與跨文化詮釋之難點。</p>
+<h4 class="sub-h">三、國際佛學研究脈絡下的索引編纂</h4>
+<p>本索引廣採國際研究成果，臚列梵文原典、附羅馬字轉寫，順應近代佛學研究之大勢。十九世紀以降，西方語文學興起，巴利、梵文佛典大量刊布，漢譯佛典研究由此進入原典對勘之新階段。日本學界此項工程，正處於這一國際學術脈絡之中。然語文考訂雖可釐清名相源流，卻不能替代義理之證悟。佛法真髓，不在文字訓詁，而在生命之覺悟。索引之價值，在於提供入門之便；既入門庭，則須得意忘言，方為究竟。</p>
+<h4 class="sub-h">四、工具書與義理學之辯證</h4>
+<p>熊十力先生所言「千條萬緒中綜會，而尋其統系，得其通理」，精闢點出工具書與義理學之辯證關係。索引呈現「千條萬緒」，義理學追求「綜會統系」。無索引，義理易流於空疏；無義理統攝，索引終淪為瑣碎資料。真實之佛學研究，當由索引入，由義理出，循環往復。索引為義理奠基，義理之精進又反過來推動工具書之完善。學術之演進，正是在「分」與「合」、「器」與「道」的張力之間曲折前行。</p>
+<h4 class="sub-h">跋</h4>
+<p>昔玄奘三藏西行求法，歸國譯經，立「五不翻」之則：祕密故、含多義故、此方無故、順古故、生善故，皆存梵音而不譯。今觀此索引，於梵文原名、音譯異稱、意譯差別，條分縷析，井然有序，可謂深得奘公遺意。然工具書終是「指月之指」，而非明月本身。學者當善用此索引以為入藏階梯，不可執條目以為佛法全體。藏海無涯，非索引所能窮盡；而索引之為津梁，實有助於渡向深處。願讀者藉此階梯，直探法源，得魚忘筌，得意忘言，方不負編者苦心，亦不負佛法深旨。</p>
+<p>歲在丙午冬月，謹識。</p>
+</div>
+
+<h2 class="sec" id="diff">原表與整理版逐類對勘</h2>
+<p style="font-size:14.5px;color:var(--ink-soft);margin:0 0 10px;">左欄據王雷泉〈日本新編《大藏經索引》介紹〉所錄五十類原表轉繁；右欄為本頁整理版。<strong>計 15 類有實質改訂</strong>（下表中以淺赭底色標示），其餘 35 類僅作文字潤飾與標點統一。帶 <span class="stx">*</span> 者為整理者補立或改訂之子目。</p>
+<div class="tools"><button class="fbtn on" id="showall">顯示全部 50 類</button> <button class="fbtn" id="showmajor">僅看實質改訂（15 類）</button></div>
+<table class="difftab" id="difftab">
+<caption>表 2　王文原表與本頁整理版五十類逐類對勘（15 類實質改訂）</caption>
+<thead><tr><th style="width:5%">類號</th><th style="width:9%">類名</th><th style="width:27%">王文原表</th><th style="width:31%">整理版</th><th>改訂說明</th></tr></thead>
+<tbody>
+<tr>
+<td class="dn">01</td><td class="dname">教說</td>
+<td>經典分類名目：①通說 ②三藏 ③九分教 ④十二分教</td><td>經典分類名目：①通說；②三藏；③九分教；④十二分教</td>
+<td>無實質改訂，僅「用語」改「之用語」等文字潤飾與細目分號統一。</td></tr><tr>
+<td class="dn">02</td><td class="dname">教判</td>
+<td>大乘小乘、一乘三乘、密宗及各宗判教之用語：①通說 ②大、小乘 ③一、三乘 ④各說</td><td>大乘小乘、一乘三乘、密宗及各宗判教之用語：①通說；②大、小乘；③一、三乘；④各說</td>
+<td>無實質改訂，僅「用語」改「之用語」等文字潤飾與細目分號統一。</td></tr><tr class="major">
+<td class="dn">03</td><td class="dname">教理</td>
+<td>表顯教理之術語，如三法印、空、中、緣起、佛性、如來藏等：①通說 ②各說</td><td>表顯教理之用語，如三法印、空、中、緣起、佛性、如來藏等：①通說；②各說；③緣起與因果；④空性與中道；⑤佛性與如來藏；⑥唯識與心識教理</td>
+<td>實質改訂：新增③④⑤⑥四目（緣起與因果、空性與中道、佛性與如來藏、唯識與心識教理），並「術語」改「用語」。</td></tr><tr class="major">
+<td class="dn">04</td><td class="dname">法相</td>
+<td>詮釋宇宙萬象與本體之名稱，與五位諸法相關：①通說 ②色法 ③心法 ④非色非心法</td><td>詮解宇宙萬象與本體之用語，與五位諸法相關：①通說；②色法；③心法；④心所法；⑤心不相應行法；⑥無為法*</td>
+<td>實質改訂：原④「非色非心法」析為④心所法、⑤心不相應行法、⑥無為法*，以合五位諸法；「詮釋…名稱」改「詮解…用語」。</td></tr><tr class="major">
+<td class="dn">05</td><td class="dname">惑業</td>
+<td>闡釋輪迴惑障、業道之用語（緣起、因果除外）：①通說 ②惑 ③業 ④苦</td><td>有關輪迴惑障、業道與苦果之用語（本類收惑、業、苦之具體法相；緣起、因果之理論總說入 3 教理，本類設參見）：①通說；②惑；③業；④苦</td>
+<td>實質改訂：釋義明定與第 3 教理之分工（緣起、因果理論總說入教理，本類設參見），並補「苦果」。</td></tr><tr class="major">
+<td class="dn">06</td><td class="dname">行位</td>
+<td>標示修行位次、斷惑證理得果之用語：①通說 ②凡夫位 ③聲聞緣覺位 ④菩薩位</td><td>標示修行位次、斷惑證理得果之用語：①通說；②凡夫位；③聲聞位；④緣覺位；⑤菩薩位</td>
+<td>實質改訂：原③「聲聞緣覺位」析為③聲聞位、④緣覺位，原④菩薩位順延為⑤。</td></tr><tr>
+<td class="dn">07</td><td class="dname">戒律</td>
+<td>戒律種類、細目、持犯等用語：①通說 ②各說</td><td>戒律種類、細目、持犯等之用語：①通說；②各說</td>
+<td>無實質改訂，僅「用語」改「之用語」等文字潤飾與細目分號統一。</td></tr><tr>
+<td class="dn">08</td><td class="dname">禪觀</td>
+<td>一般禪定、三昧、觀法之用語：①通說 ②禪定 ③觀法</td><td>一般禪定、三昧、觀法之用語：①通說；②禪定；③觀法</td>
+<td>無實質改訂，僅「用語」改「之用語」等文字潤飾與細目分號統一。</td></tr><tr>
+<td class="dn">09</td><td class="dname">世界</td>
+<td>三界、六道等用語：①通說（含三界六道、二十五有）②天 ③人 ④地獄 ⑤餓鬼 ⑥畜生 ⑦阿修羅 ⑧其他</td><td>三界、六道等之用語：①通說（含三界六道、二十五有）；②天；③人；④地獄；⑤餓鬼；⑥畜生；⑦阿修羅；⑧其他</td>
+<td>無實質改訂，僅「用語」改「之用語」等文字潤飾與細目分號統一。</td></tr><tr class="major">
+<td class="dn">10</td><td class="dname">佛</td>
+<td>佛之德性、身土、佛名、諸尊用語：①通說 ②德性 ③佛身 ④佛土 ⑤佛名 ⑥諸尊</td><td>佛之德性、身土與佛、菩薩、諸尊名號之用語：①通說；②德性；③佛身；④佛土；⑤佛名；⑥菩薩名號*；⑦諸尊</td>
+<td>實質改訂：補立⑥「菩薩名號*」，原⑥諸尊順延為⑦；釋義增「與佛、菩薩、諸尊名號」。</td></tr><tr class="major">
+<td class="dn">11</td><td class="dname">人物</td>
+<td>依身分類之固有名詞：①比丘、比丘尼 ②優婆塞、優婆夷 ③仙人 ④外道 ⑤菩薩 ⑥其他</td><td>有關人物專名與身分類稱之詞彙（原類名「人名」，子目原多為身分類稱而缺專名格，今補立）：①比丘、比丘尼；②優婆塞、優婆夷；③仙人；④外道；⑤菩薩；⑥人物專名*；⑦其他</td>
+<td>實質改訂：類名「人名」改「人物」，補立⑥「人物專名*」，原⑥其他順延為⑦；釋義指明原目多為身分類稱。</td></tr><tr class="major">
+<td class="dn">12</td><td class="dname">教派</td>
+<td>學派、宗派用語：①學派 ②宗派</td><td>有關學派、部派與宗派之用語：①學派、部派*；②宗派</td>
+<td>實質改訂：①「學派」改「學派、部派*」，增「部派」一格。</td></tr><tr>
+<td class="dn">13</td><td class="dname">教團</td>
+<td>僧伽、教團法規及僧階用語：①通說 ②法規 ③僧階 ④其他</td><td>有關僧伽、教團法規及僧階之用語：①通說；②法規；③僧階；④其他</td>
+<td>無實質改訂，僅「用語」改「之用語」等文字潤飾與細目分號統一。</td></tr><tr>
+<td class="dn">14</td><td class="dname">寺院</td>
+<td>寺院相關用語：①通說 ②各說</td><td>有關寺院之用語：①通說；②各說</td>
+<td>無實質改訂，僅「用語」改「之用語」等文字潤飾與細目分號統一。</td></tr><tr>
+<td class="dn">15</td><td class="dname">信仰</td>
+<td>各類信仰用語：①通說 ②各種信仰</td><td>有關各種信仰之用語：①通說；②各種信仰</td>
+<td>無實質改訂，僅「用語」改「之用語」等文字潤飾與細目分號統一。</td></tr><tr>
+<td class="dn">16</td><td class="dname">儀禮</td>
+<td>佛事、僧眾儀式作法用語：①通說 ②佛事 ③作法 ④僧眾行儀</td><td>有關佛事、僧眾儀式作法之用語：①通說；②佛事；③作法；④僧眾行儀</td>
+<td>無實質改訂，僅「用語」改「之用語」等文字潤飾與細目分號統一。</td></tr><tr>
+<td class="dn">17</td><td class="dname">事相</td>
+<td>密宗四度加行、灌頂行法用語：①通說 ②行法 ③四度加行 ④護摩 ⑤灌頂 ⑥其他</td><td>有關密宗四度加行、灌頂行法之用語：①通說；②行法；③四度加行；④護摩；⑤灌頂；⑥其他</td>
+<td>無實質改訂，僅「用語」改「之用語」等文字潤飾與細目分號統一。</td></tr><tr>
+<td class="dn">18</td><td class="dname">曼陀羅</td>
+<td>密宗本尊、曼荼羅用語：①通說 ②各說</td><td>有關密宗本尊、曼荼羅之用語：①通說；②各說</td>
+<td>無實質改訂，僅「用語」改「之用語」等文字潤飾與細目分號統一。</td></tr><tr>
+<td class="dn">19</td><td class="dname">印契</td>
+<td>密宗印契（手印）用語：①通說 ②各說</td><td>有關密宗印契（手印）之用語：①通說；②各說</td>
+<td>無實質改訂，僅「用語」改「之用語」等文字潤飾與細目分號統一。</td></tr><tr class="major">
+<td class="dn">20</td><td class="dname">陀羅尼</td>
+<td>陀羅尼相關用語：①通說 ②真言（純密）③明咒（雜密）④其他</td><td>有關陀羅尼之用語（「純密」「雜密」為日本密教判教分類語；民間禁咒方術與密教儀軌程序分見 22、17；經中咒語條目（非獨立陀羅尼經者）亦入此類，不歸入10佛或22咒術）：①通說；②真言（純密）；③明咒（雜密）；④其他</td>
+<td>實質改訂：釋義補「純密」「雜密」為日本密教判教語，並明定與 22 咒術、17 事相及 10 佛之界分。</td></tr><tr>
+<td class="dn">21</td><td class="dname">外教</td>
+<td>婆羅門教、印度諸學派、儒教、道教、神道用語：①通說 ②婆羅門 ③印度諸學派 ④儒教 ⑤道教 ⑥神道 ⑦其他</td><td>有關婆羅門教、印度諸學派、儒教、道教、神道之用語：①通說；②婆羅門；③印度諸學派；④儒教；⑤道教；⑥神道；⑦其他</td>
+<td>無實質改訂，僅「用語」改「之用語」等文字潤飾與細目分號統一。</td></tr><tr class="major">
+<td class="dn">22</td><td class="dname">咒術</td>
+<td>幻化、咒術用語：①通說 ②幻化 ③咒術</td><td>有關幻化、咒術與民間禁咒方術之用語（密教陀羅尼與儀軌行法分入 20、17）：①通說；②幻化；③禁咒與方術*</td>
+<td>實質改訂：原③「咒術」改「禁咒與方術*」，釋義指明密教陀羅尼與行法分入 20、17。</td></tr><tr>
+<td class="dn">23</td><td class="dname">天文、曆數</td>
+<td>天文、時節、算數、度量衡用語：①通說 ②日月星宿 ③氣象 ④時分 ⑤歲月 ⑥宿曜曆及吉凶日 ⑦方位 ⑧算數 ⑨度量衡</td><td>有關天文、時節、算數、度量衡之用語：①通說；②日月星宿；③氣象；④時分；⑤歲月；⑥宿曜曆及吉凶日；⑦方位；⑧算數；⑨度量衡</td>
+<td>正字：「宿曜歷」改「宿曜曆」；餘為「用語」改「之用語」與分號統一。</td></tr><tr>
+<td class="dn">24</td><td class="dname">地理</td>
+<td>地理、地名用語：①通說 ②地名 ③山名 ④水名 ⑤園林名</td><td>有關地理、地名之用語：①通說；②地名；③山名；④水名；⑤園林名</td>
+<td>無實質改訂，僅「用語」改「之用語」等文字潤飾與細目分號統一。</td></tr><tr>
+<td class="dn">25</td><td class="dname">動物</td>
+<td>動物用語：①通說 ②各說</td><td>有關動物之用語：①通說；②各說</td>
+<td>無實質改訂，僅「用語」改「之用語」等文字潤飾與細目分號統一。</td></tr><tr>
+<td class="dn">26</td><td class="dname">植物</td>
+<td>植物用語：①通說 ②各說</td><td>有關植物之用語：①通說；②各說</td>
+<td>無實質改訂，僅「用語」改「之用語」等文字潤飾與細目分號統一。</td></tr><tr>
+<td class="dn">27</td><td class="dname">礦物</td>
+<td>礦物用語：①通說 ②各說</td><td>有關礦物之用語：①通說；②各說</td>
+<td>無實質改訂，僅「用語」改「之用語」等文字潤飾與細目分號統一。</td></tr><tr class="major">
+<td class="dn">28</td><td class="dname">物理</td>
+<td>近似物理、化學之用語：①通說 ②色 ③形狀 ④聲音 ⑤光熱</td><td>有關色法與自然物質現象之用語（置於佛典色法與四大極微分析脈絡理解；原釋義謂「編者認為與物理、化學相涉」）：①通說；②色；③形狀；④聲音；⑤光熱</td>
+<td>實質改訂：釋義改以佛典色法與四大極微分析脈絡理解，並保存原釋義「編者認為與物理、化學相涉」以為對照。</td></tr><tr class="major">
+<td class="dn">29</td><td class="dname">論理</td>
+<td>因明、論理學用語：①因明 ②論理</td><td>有關因明與一般論理、辯論法之用語：①因明；②論理學與辯論法*</td>
+<td>實質改訂：②「論理」改「論理學與辯論法*」，增「一般論理、辯論法」之範圍。</td></tr><tr class="major">
+<td class="dn">30</td><td class="dname">心理</td>
+<td>近似心理學之用語</td><td>有關心識活動與心理現象之用語（在佛典中多屬心王、心所與認識作用之分析，非近代實驗心理學；原釋義謂「編者認為與心理學相涉」）</td>
+<td>實質改訂：釋義限定為心王、心所與認識作用之分析，明非近代實驗心理學，並存原釋義。</td></tr><tr>
+<td class="dn">31</td><td class="dname">倫理</td>
+<td>倫理、道德用語（如恩義等）</td><td>有關倫理、道德之用語（如恩義等）</td>
+<td>無實質改訂，僅「用語」改「之用語」等文字潤飾與細目分號統一。</td></tr><tr>
+<td class="dn">32</td><td class="dname">教育</td>
+<td>教育相關用語</td><td>有關教育之用語</td>
+<td>無實質改訂，僅「用語」改「之用語」等文字潤飾與細目分號統一。</td></tr><tr>
+<td class="dn">33</td><td class="dname">生理、衛生</td>
+<td>生理與衛生用語：①通說 ②身體 ③出生 ④生理 ⑤衛生</td><td>有關生理與衛生之用語：①通說；②身體；③出生；④生理；⑤衛生</td>
+<td>無實質改訂，僅「用語」改「之用語」等文字潤飾與細目分號統一。</td></tr><tr>
+<td class="dn">34</td><td class="dname">醫術、藥學</td>
+<td>醫術、藥學用語：①通說 ②療法 ③病名 ④藥</td><td>有關醫術、藥學之用語：①通說；②療法；③病名；④藥</td>
+<td>無實質改訂，僅「用語」改「之用語」等文字潤飾與細目分號統一。</td></tr><tr class="major">
+<td class="dn">35</td><td class="dname">民族</td>
+<td>民族、種族用語：①民族 ②種族 ③其他</td><td>有關民族、族群與種族之用語：①民族名*；②種族；③其他</td>
+<td>實質改訂：①「民族」改「民族名*」，補「族群」一詞。</td></tr><tr>
+<td class="dn">36</td><td class="dname">社會</td>
+<td>家族、身分、階級等用語：①通說 ②家族 ③身分 ④階級 ⑤其他（淫女、盜賊、囚人、黃門等）</td><td>有關家族、身分、階級等之用語：①通說；②家族；③身分；④階級；⑤其他（淫女、盜賊、囚人、黃門等）</td>
+<td>無實質改訂，僅「用語」改「之用語」等文字潤飾與細目分號統一。</td></tr><tr>
+<td class="dn">37</td><td class="dname">政治</td>
+<td>政治、法制、軍事用語：①通說 ②行政 ③法律 ④軍事</td><td>有關政治、法制、軍事之用語：①通說；②行政；③法律；④軍事</td>
+<td>無實質改訂，僅「用語」改「之用語」等文字潤飾與細目分號統一。</td></tr><tr>
+<td class="dn">38</td><td class="dname">產業、經濟</td>
+<td>一般產業、經濟用語：①通說 ②職業 ③財政 ④財物</td><td>有關一般產業、經濟之用語：①通說；②職業；③財政；④財物</td>
+<td>無實質改訂，僅「用語」改「之用語」等文字潤飾與細目分號統一。</td></tr><tr>
+<td class="dn">39</td><td class="dname">風習</td>
+<td>飲食、衣服、風俗用語：①通說 ②食物 ③調味品 ④飲料 ⑤衣服 ⑥裁縫 ⑦風俗 ⑧娛樂</td><td>有關飲食、衣服、風俗之用語：①通說；②食物；③調味品；④飲料；⑤衣服；⑥裁縫；⑦風俗；⑧娛樂</td>
+<td>無實質改訂，僅「用語」改「之用語」等文字潤飾與細目分號統一。</td></tr><tr>
+<td class="dn">40</td><td class="dname">言語</td>
+<td>語言種類、文字、文法、翻譯及梵語、巴利語音譯名詞：①通說 ②種類 ③文字 ④文法 ⑤翻譯 ⑥音譯名詞 ⑦其他</td><td>有關語言種類、文字、文法、翻譯之用語及梵語、巴利語等音譯名詞：①通說；②種類；③文字；④文法；⑤翻譯；⑥音譯名詞；⑦其他</td>
+<td>無實質改訂，僅「用語」改「之用語」等文字潤飾與細目分號統一。</td></tr><tr class="major">
+<td class="dn">41</td><td class="dname">名數</td>
+<td>以數目合成之用語</td><td>以數目合成之用語。本類改作「跨類形式標籤類」：主詞先按義入主題類（如教理、惑業等），本類僅彙列詞目與其主收類之索引號，不另編重複釋義。（不分細目）</td>
+<td>實質改訂：改作「跨類形式標籤類」，主詞按義入主題類，本類僅彙列詞目與主收類索引號，不另編重複釋義。</td></tr><tr>
+<td class="dn">42</td><td class="dname">典籍</td>
+<td>一般典籍用語（含品名）：①通說 ②書名 ③引用書名 ④品名</td><td>有關一般典籍之用語（含品名）：①通說；②書名；③引用書名；④品名</td>
+<td>無實質改訂，僅「用語」改「之用語」等文字潤飾與細目分號統一。</td></tr><tr class="major">
+<td class="dn">43</td><td class="dname">紀年</td>
+<td>年號、干支、王朝等用語</td><td>有關紀年與王朝斷代之語：①年號；②干支；③王朝*</td>
+<td>實質改訂：原無細目，今析為①年號、②干支、③王朝*，並補「王朝斷代」之界定。</td></tr><tr>
+<td class="dn">44</td><td class="dname">文藝</td>
+<td>譬喻、因緣、詩頌等文藝用語：①通說 ②本生 ③因緣 ④譬喻 ⑤文疏 ⑥詩偈</td><td>譬喻、因緣、詩頌等與文藝有關之用語：①通說；②本生；③因緣；④譬喻；⑤文疏；⑥詩偈</td>
+<td>無實質改訂，僅「用語」改「之用語」等文字潤飾與細目分號統一。</td></tr><tr>
+<td class="dn">45</td><td class="dname">音樂</td>
+<td>音樂用語：①通說 ②音聲律品 ③調子 ④聲譜 ⑤典目 ⑥樂器</td><td>有關音樂之用語：①通說；②音聲律品；③調子；④聲譜；⑤典目；⑥樂器</td>
+<td>無實質改訂，僅「用語」改「之用語」等文字潤飾與細目分號統一。</td></tr><tr>
+<td class="dn">46</td><td class="dname">建築</td>
+<td>建築用語：①通說 ②種類 ③規物 ④技法 ⑤堂舍</td><td>有關建築之用語：①通說；②種類；③規物；④技法；⑤堂舍</td>
+<td>無實質改訂，僅「用語」改「之用語」等文字潤飾與細目分號統一。</td></tr><tr>
+<td class="dn">47</td><td class="dname">圖象</td>
+<td>佛菩薩形相繪畫、雕刻用語：①通說 ②繪畫 ③雕刻</td><td>有關佛、菩薩形相繪畫、雕刻之用語：①通說；②繪畫；③雕刻</td>
+<td>無實質改訂，僅「用語」改「之用語」等文字潤飾與細目分號統一。</td></tr><tr>
+<td class="dn">48</td><td class="dname">工藝</td>
+<td>美術工藝用語：①通說 ②題目 ③形象 ④素材 ⑤技巧</td><td>有關美術工藝之用語：①通說；②題目；③形象；④素材；⑤技巧</td>
+<td>無實質改訂，僅「用語」改「之用語」等文字潤飾與細目分號統一。</td></tr><tr>
+<td class="dn">49</td><td class="dname">器物</td>
+<td>器具、佛具用語：①通說 ②佛具 ③器具</td><td>有關器具、佛具之用語：①通說；②佛具；③器具</td>
+<td>無實質改訂，僅「用語」改「之用語」等文字潤飾與細目分號統一。</td></tr><tr>
+<td class="dn">50</td><td class="dname">雜語</td>
+<td>不屬以上四十九類之詞彙</td><td>不屬以上四十九類之詞彙</td>
+<td>無實質改訂，僅「用語」改「之用語」等文字潤飾與細目分號統一。</td></tr>
+</tbody>
+</table>
+
+<h2 class="sec" id="xref">與本系列報告對讀</h2>
+<div class="xref">
+<div class="xitem"><h3><a href="佛教史料學深度研究報告.html">《佛教史料學》深度研究</a></h3><p>藍吉富謂目錄、索引與類例即史料學之方法自覺。五十類表以詞彙分類 補充部類目錄：前者回答「某義理散見何經」，後者回答「某典籍收在何部」，二者合構大藏經的雙重檢索坐標。</p></div>
+<div class="xitem"><h3><a href="大正新脩大藏經深度研究報告.html">《大正新脩大藏經》深度研究</a></h3><p>《大正藏》正編 2,459 部、8,982 卷按部類排列；五十類表出於別卷索引，將經、律、論、密教與撰述中的名相重行條理，可視為「由典籍單位轉向概念單位」的二次文獻工程。</p></div>
+<div class="xitem"><h3><a href="印順法師佛學著作集深度研究報告.html">《印順法師佛學著作集》深度研究</a></h3><p>第 3 教理（緣起與因果、空性與中道、佛性與如來藏、唯識與心識教理）與第 2 教判，正可與印順《成佛之道》《佛法概論》之科判互勘，觀察古代索引類目如何 預示現代佛學體系。</p></div>
+<div class="xitem"><h3><a href="呂澂佛學著作集深度研究報告.html">《呂澂佛學著作集》深度研究</a></h3><p>第 4 法相（五位諸法）、第 28 物理（色法與四大極微）、第 29 論理（因明）、第 30 心理（心王心所）四類，與呂澂梵藏校勘、因明與唯識名相之考訂最直接相關，亦見傳統類目對近代學科的分判分寸。</p></div>
+<div class="xitem"><h3><a href="CBETA選集深度研究報告.html">《CBETA 選集》深度研究</a></h3><p>第 41 名數改作跨類形式標籤類，主詞按義入主題類而不重複釋義，與 CBETA 選集「補遺、校訂、還譯、會集」四類型同屬數位時代對冗餘編目方法的自覺修正。</p></div>
+<div class="xitem"><h3><a href="漢譯南傳大藏經深度研究報告.html">《漢譯南傳大藏經》深度研究</a></h3><p>第 9 世界（三界六道、二十五有）、第 5 惑業、第 6 行位等類，以漢傳名相為綱；持與《漢譯南傳大藏經》之四諦、緣起、阿毗達磨心法對讀，可見漢南兩系概念分流與互補之處。</p></div>
+</div>
+
+<div class="note-box">
+<b>編例說明</b>　本表為《大藏經索引》五十類之整理版，依所定稿本逐類錄入，僅將原稿中 HTML 字符實體還原為繁體漢字（果、藏、法、位、號），釋義與細目文字一仍其舊。星號 * 為整理者補立或改訂標記；五疑難詞之《大正藏》檢索佐證係就本地經庫 T01–T85 全文逐字統計，僅供校勘參考，正式定稿仍須逐詞查對《大藏經索引》原刊頁欄。本頁另全文轉錄王雷泉〈日本新編《大藏經索引》介紹〉暨其「方法論與學術史反思」，並附五十類原表與整理版逐類對勘，以見編纂沿革與改訂依據。本頁為自包含 HTML，可離線開啟。
+</div>
+
+</div>
+
+<div class="footer">
+<p>佛典檢索與文獻研究系列 · 《大藏經索引》五十類表 · 2026-12-30 增補。所有內部連結採相對路徑，與報告置於同一資料夾即可正常點擊。</p>
+</div>
+
+
+<script>
+(function(){
+  var q=document.getElementById('q'), empty=document.getElementById('empty');
+  var btns=Array.prototype.slice.call(document.querySelectorAll('.fbtn'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('.card'));
+  var gsecs=Array.prototype.slice.call(document.querySelectorAll('.gsec'));
+  var group='all', kw='';
+  function apply(){
+    var any=false;
+    cards.forEach(function(c){
+      var okG=(group==='all'||c.closest('.gsec').getAttribute('data-g')===group);
+      var okQ=(!kw||(c.getAttribute('data-k')||'').toLowerCase().indexOf(kw)>=0);
+      var show=okG&&okQ;
+      c.style.display=show?'':'none';
+      if(show) any=true;
+    });
+    gsecs.forEach(function(g){
+      var vis=Array.prototype.some.call(g.querySelectorAll('.card'),function(c){return c.style.display!=='none';});
+      g.style.display=vis?'':'none';
+    });
+    empty.style.display=any?'none':'block';
+  }
+  q.addEventListener('input',function(){kw=q.value.trim().toLowerCase();apply();});
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    group=b.getAttribute('data-g');
+    btns.forEach(function(x){x.classList.toggle('on',x===b);});
+    apply();
+  });});
+})();
+</script>
+
+<script>
+(function(){
+  var showall=document.getElementById('showall'), showmajor=document.getElementById('showmajor');
+  var rows=Array.prototype.slice.call(document.querySelectorAll('#difftab tbody tr'));
+  function set(mode){
+    rows.forEach(function(r){r.style.display=(mode==='all'||r.className==='major')?'':'none';});
+    showall.classList.toggle('on',mode==='all');
+    showmajor.classList.toggle('on',mode==='major');
+  }
+  showall.addEventListener('click',function(){set('all');});
+  showmajor.addEventListener('click',function(){set('major');});
+})();
+</script>
+</body>
+</html>
